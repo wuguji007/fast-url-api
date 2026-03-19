@@ -1,4 +1,4 @@
-# Fast URL API — 短網址服務
+# FastURL API — 短網址服務
 
 以 **FastAPI + PostgreSQL + Docker** 建構的 RESTful API 服務，部署於 AWS EC2。
 專注於後端架構設計，涵蓋資料庫建模、容器化部署與雲端上線的完整流程。
